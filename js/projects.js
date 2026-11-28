@@ -77,8 +77,7 @@ window.PROJECTS = [
         role:"Created social media content and promotional copy for youth basketball programs, highlighting player development, training opportunities, and registration campaigns.",
         posts:[
       { type:"carousel", brand:"perseverance_basketball", avatar:"PB", caption:"Coaching, competing and getting better every time out. Our players are putting in the work where it counts — on the court. 🏀\n\nRegister today!", slides:["images/work/pbb-1.webp","images/work/pbb-2.webp","images/work/pbb-3.webp"] },
-      { type:"carousel", brand:"perseverance_basketball", avatar:"PB", caption:"Build skills. Build confidence. Play the game. 🏀\n\nRegister today!\n\n#perseverancebasketball #basketballtraining #youthbasketball #wellingtonfl #floridabasketball", slides:["images/work/pbb-5.webp","images/work/pbb-6.webp","images/work/pbb-7.webp"] },
-      { type:"post", brand:"perseverance_basketball", avatar:"PB", caption:"Nothing but hustle and love for the game. ❤️🏀\n\nRegister today!", image:"images/work/pbb-4.webp" }
+      { type:"carousel", brand:"perseverance_basketball", avatar:"PB", caption:"Build skills. Build confidence. Play the game. 🏀\n\nRegister today!\n\n#perseverancebasketball #basketballtraining #youthbasketball #wellingtonfl #floridabasketball", slides:["images/work/pbb-5.webp","images/work/pbb-6.webp","images/work/pbb-7.webp"] }
         ] }
     ] },
   { id:"academic", title:"University of Florida Projects", subtitle:"Campaign planning and brand strategy for Animal HealthCare Center",
