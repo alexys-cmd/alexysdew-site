@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..600&family=DM+Sans:opsz,wght@9..40,400..600&family=Instrument+Serif:ital@0;1&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=13">
+<link rel="stylesheet" href="css/site.css?v=14">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -184,6 +184,10 @@
   dlg.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('.mk-track');if(!t)return;if(e.key==='ArrowRight'){t.scrollBy({left:t.clientWidth,behavior:'smooth'});e.preventDefault();}if(e.key==='ArrowLeft'){t.scrollBy({left:-t.clientWidth,behavior:'smooth'});e.preventDefault();}});
   dlg.querySelector('.pd-x').addEventListener('click',()=>dlg.close());
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+  /* deep links from the homepage: ?filter=<category> or ?open=<project id> */
+  const q=new URLSearchParams(location.search),qf=q.get('filter'),qo=q.get('open');
+  if(qf&&CATS.includes(qf)){const b=[...fb.querySelectorAll('.chip')].find(x=>x.textContent===qf);if(b)b.click();requestAnimationFrame(()=>document.getElementById('work-title').scrollIntoView({block:'start'}));}
+  if(qo){const b=document.querySelector(`[data-open="${CSS.escape(qo)}"]`);if(b){b.scrollIntoView({block:'center'});b.click();}}
 }
 </script>
 <script src="js/scallop.js?v=3" defer></script>
