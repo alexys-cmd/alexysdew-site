@@ -495,7 +495,7 @@ time{font-size:13.5px;color:var(--muted);letter-spacing:.02em}
 /* ---- light motion (js/fx.js) ---- */
 .pthumb img{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .pcard:hover .pthumb img,.pcard:focus-visible .pthumb img{transform:scale(1.06)}
-.fx .fx-up{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx .fx-up{opacity:0;transform:translateY(10px);transition:opacity .45s ease-out,transform .45s ease-out}
 .fx .fx-up.fx-in{opacity:1;transform:none}
 .connect-title svg{transform-origin:50% 55%;display:inline-block}
 .fx-beat{animation:fx-beat 1.1s ease-in-out 1}
