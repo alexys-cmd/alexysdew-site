@@ -67,8 +67,9 @@ window.PROJECTS = [
       { title:"Florida Panthers", label:"Personal work", agency:false,
         role:"Original game-day TikToks and hockey storytelling that I create for my sports TikTok account.",
         posts:[
-          { type:"reel", inline:true, brand:"girlzinhockey13", avatar:"G", caption:"Dear Santa, I have my Christmas list🏒❤️💚\n\n@Florida Panthers", poster:"images/work/panthers-christmas-poster.webp", video:"images/work/panthers-christmas.mp4" },
-          { type:"reel", inline:true, brand:"girlzinhockey13", avatar:"G", caption:"i was gonna play hard to get but what section are we in 😭", poster:"images/work/panthers-datenight-poster.webp", video:"images/work/panthers-datenight.mp4" },
+          { type:"reel", brand:"girlzinhockey13", avatar:"G", caption:"Dear Santa, I have my Christmas list🏒❤️💚\n\n@Florida Panthers", poster:"images/work/panthers-christmas-poster.webp", video:"images/work/panthers-christmas.mp4" },
+          { type:"reel", brand:"girlzinhockey13", avatar:"G", caption:"i was gonna play hard to get but what section are we in 😭", poster:"images/work/panthers-datenight-poster.webp", video:"images/work/panthers-datenight.mp4" },
+          { type:"reel", brand:"girlzinhockey13", avatar:"G", caption:"Hockey is better with besties 🏒🫶🏻 Drop a ❤️ in the comments if you're looking for more Panthers friends!", poster:"images/work/panthers-besties-poster.webp", video:"images/work/panthers-besties.mp4" },
           /* Add your Panthers work here, e.g.
              { type:"photo", image:"images/work/panthers-1.webp", alt:"...", caption:"..." },
              { type:"reel", brand:"sociallyalexys", avatar:"AD", caption:"...", video:"images/work/panthers-1.mp4", poster:"images/work/panthers-1.webp" } */
