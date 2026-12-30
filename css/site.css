@@ -284,7 +284,7 @@ h2.center{margin-bottom:28px}
 @media (max-width:860px){.r-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.job{padding:22px 20px}.job-head .pill{white-space:normal}}
 .r-grid{align-items:stretch}
-.skills-panel{display:flex;flex-direction:column;gap:30px;justify-content:center}
+.skills-panel{display:flex;flex-direction:column;gap:30px;justify-content:flex-start}
 .skills-panel h2{margin:0 0 14px}
 .skills-panel .tags{gap:12px 10px}
 .skills-panel .tags li{padding:9px 16px}
